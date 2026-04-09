@@ -1,0 +1,396 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #05070d;
+    color: #ffffff;
+    font-family: Orbitron, sans-serif;
+}
+
+.spacer {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background-image:
+        linear-gradient(rgba(3, 5, 12, 0.45), rgba(3, 5, 12, 0.7)),
+        url("fond 40k.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6rem;
+}
+
+.title-outer {
+    width: 80%;
+    max-width: 950px;
+    min-height: 220px;
+    padding: 2rem;
+    border-radius: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        rgba(18, 22, 48, 0.82),
+        rgba(34, 22, 58, 0.72),
+        rgba(8, 12, 28, 0.88)
+    );
+    border: 1px solid rgba(180, 190, 255, 0.18);
+    box-shadow:
+        0 0 25px rgba(92, 120, 255, 0.12),
+        0 0 60px rgba(140, 90, 255, 0.10),
+        0 20px 50px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+    text-align: center;
+}
+
+.main-title {
+    margin: 0;
+    font-size: 3.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+    color: #eef2ff;
+    text-shadow:
+        0 0 10px rgba(180, 200, 255, 0.25),
+        0 0 24px rgba(130, 90, 255, 0.20),
+        2px 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.story-box {
+    width: 70%;
+    max-width: 800px;
+    padding: 1.8rem;
+    border-radius: 1.8rem;
+    text-align: center;
+    background: rgba(8, 12, 28, 0.72);
+    border: 1px solid rgba(180, 190, 255, 0.12);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(4px);
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.baratin {
+    margin: 0 0 1.5rem 0;
+    min-height: 90px;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: rgba(230, 235, 255, 0.9);
+    width: 100%;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    box-sizing: border-box;
+}
+
+.button {
+    padding: 0.9rem 1.4rem;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #6f7cff, #9c63ff);
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
+
+.card {
+    margin: 200px auto;
+    width: 800px;
+    max-width: 90%;
+    min-height: 680px;
+    padding: 2rem;
+    box-sizing: border-box;
+    border-radius: 2rem;
+    background: linear-gradient(
+        135deg,
+        rgba(14, 18, 36, 0.95),
+        rgba(22, 12, 38, 0.95)
+    );
+    border: 1px solid rgba(180, 190, 255, 0.14);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    color: #eef2ff;
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 2rem;
+}
+
+.card p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: rgba(230, 235, 255, 0.85);
+}
+
+@media (max-width: 768px) {
+    .title-outer,
+    .story-box {
+        width: 90%;
+    }
+
+    .main-title {
+        font-size: 2.6rem;
+    }
+
+    .baratin {
+        min-height: 140px;
+        font-size: 1rem;
+    }
+
+    .card {
+        margin: 120px auto;
+    }
+}
+
+.card-intro {
+    position: relative;
+    background-image:
+        linear-gradient(rgba(5, 12, 10, 0.25), rgba(5, 12, 10, 0.45)),
+        url("card1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.texte-cache {
+    position: absolute;
+    inset: 0;
+    padding: 2.5rem 2rem 6rem 2rem;
+    box-sizing: border-box;
+    background: rgba(5, 10, 10, 0.82);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    visibility: hidden;
+    overflow-y: auto;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1;
+}
+
+.texte-cache.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.texte-intro {
+    color: #eef6e8;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    text-align: left;
+    white-space: normal;
+}
+
+.btn-texte {
+    position: absolute;
+    left: 50%;
+    bottom: 2rem;
+    transform: translateX(-50%);
+    padding: 1rem 1.6rem;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #7ee081, #2f8f46);
+    color: #08110a;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    z-index: 2;
+    transition: transform 0.2s ease;
+}
+
+.btn-texte:hover {
+    transform: translateX(-50%) translateY(-2px);
+}
+
+.texte-intro {
+    color: #eef6e8;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    text-align: left;
+    white-space: normal;
+}
+
+.paragraphe-texte {
+    margin: 0 0 1rem 0;
+}
+
+.word {
+    display: inline-block;
+}
+
+.char {
+    display: inline-block;
+}
+
+.resume-card {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 700px;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    background: rgba(5, 10, 10, 0.68);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(220, 255, 220, 0.12);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+    text-align: center;
+    z-index: 1;
+    box-sizing: border-box;
+    display: block;
+}
+
+.resume-card h2 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: #e9f7df;
+}
+
+.resume-card p {
+    margin: 0 0 1rem 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(235, 245, 230, 0.92);
+}
+
+.resume-card p:last-child {
+    margin-bottom: 0;
+}
+
+.card-factions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 2rem;
+    min-height: auto;
+}
+
+.card-main-title {
+    margin: 0 0 2rem 0;
+    font-size: 2rem;
+    text-align: center;
+    color: #eef2ff;
+}
+
+.image-content {
+    width: 100%;
+    max-width: 420px;
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+}
+
+.image-container::before {
+    content: "";
+    display: block;
+    padding-top: 133.8%;
+}
+
+.images {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 8px;
+    grid-template-areas:
+        "img-1 img-1 img-1"
+        "img-1 img-1 img-1"
+        "img-1 img-1 img-1"
+        "img-2 img-3 img-4";
+}
+
+.product {
+    border-radius: 1rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    overflow: hidden;
+    will-change: transform;
+}
+
+.product[data-grid="img-1"] {
+    grid-area: img-1;
+    cursor: default;
+}
+
+.product[data-grid="img-2"] {
+    grid-area: img-2;
+}
+
+.product[data-grid="img-3"] {
+    grid-area: img-3;
+}
+
+.product[data-grid="img-4"] {
+    grid-area: img-4;
+}
+
+.faction-info {
+    margin-top: 2rem;
+    text-align: center;
+    max-width: 700px;
+}
+
+.faction-title {
+    margin: 0 0 1rem 0;
+    font-size: 1.6rem;
+    color: #eef2ff;
+}
+
+.product-1 {
+    background-image: url(AdeptusAstartes.jpg);
+}
+
+.product-2 {
+    background-image: url(AstraMilitarum.jpg);
+}
+
+.product-3 {
+    background-image: url(Sœur_de_bataille.jpg);
+}
+
+.product-4 {
+    background-image: url(AdeptusMechanicus.jpg);
+}
+
+.chaos-1 {
+    background-image: url(EluSpaceMarineDuChaos.jpg);
+}
+
+.chaos-2 {
+    background-image: url(Tyranides.jpg);
+}
+
+.chaos-3 {
+    background-image: url(Ork.jpg);
+}
+
+.chaos-4 {
+    background-image: url(LeChaos.jpg);
+}

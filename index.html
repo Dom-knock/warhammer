@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warhammer 40K</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="spacer">
+        <div class="hero-content">
+            <div class="title-outer">
+                <h1 class="main-title">Warhammer 40K</h1>
+            </div>
+
+            <div class="story-box">
+                <p class="baratin">
+                    Une galaxie en guerre ! La galaxie est le théâtre d'une guerre sans fin, et la survie de chaque âme ne tient qu'à un fil.
+                </p>
+
+                <button id="next" class="button" type="button">
+                    Next
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card card-intro" data-aos="fade-up-right" data-aos-duration="1800" data-aos-delay="300" data-aos-mirror="true" data-aos-once="false">
+        <div class="texte-cache" id="texte-cache">
+            <div class="texte-intro" id="texte-intro"></div>
+        </div>
+        <div class="resume-card">
+            <h2>L'Imperium</h2>
+            <p>Depuis plus de cent siècles, l'Empereur se tient immobile sur le Trône d'Or de Terra...</p>
+            <p>Être un homme en cette époque, c'est être un individu noyé dans la multitude...</p>
+            <p>Cet univers est vaste, mais pas assez pour que vous échappiez à votre destin…</p>
+        </div>
+        <button class="btn-texte" id="btn-texte" type="button">Voir le texte</button>
+    </div>
+
+    <div class="card card-factions" data-aos="zoom-out-up" data-aos-duration="1800" data-aos-delay="300" data-aos-mirror="true" data-aos-once="false">
+        <h2 class="card-main-title">Les factions de l'Imperium</h2>
+
+        <div class="image-content">
+            <div class="image-container">
+                <div class="images">
+                    <div class="product product-1 active-product"
+                        data-grid="img-1"
+                        data-title="Les Space Marines"
+                        data-text="Les Space Marines sont des guerriers génétiquement améliorés, véritables anges de la mort.">
+                    </div>
+
+                    <div class="product product-2"
+                        data-grid="img-2"
+                        data-title="L'Astra Militarum"
+                        data-text="L'Astra Militarum représente la force brute de l'humanité.">
+                    </div>
+
+                    <div class="product product-3"
+                        data-grid="img-3"
+                        data-title="Les Soeurs de Bataille"
+                        data-text="Les Sœurs de Bataille sont les guerrières fanatiques de l'Imperium, entièrement dévouées à l'Empereur.">
+                    </div>
+
+                    <div class="product product-4"
+                        data-grid="img-4"
+                        data-title="L'Adeptus Mechanicus"
+                        data-text="L'Adeptus Mechanicus vénère la machine comme une divinité et recherche sans cesse les savoirs anciens.">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="faction-info">
+            <h3 class="faction-title">Les Space Marines</h3>
+            <p class="faction-text">Les Space Marines sont des guerriers génétiquement améliorés, véritables anges de la mort.</p>
+        </div>
+    </div>
+
+    <div class="card card-factions" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000" data-aos-mirror="true" data-aos-once="false">
+        <h2 class="card-main-title">Les ennemis de l'Imperium</h2>
+
+        <div class="image-content">
+            <div class="image-container">
+                <div class="images">
+                    <div class="product chaos-1"
+                        data-grid="img-1"
+                        data-title="Les Space Marines du Chaos"
+                        data-text="Corrompus par les dieux du Chaos, ces anciens Space Marines sont devenus des guerriers impitoyables et déformés.">
+                    </div>
+
+                    <div class="product chaos-2"
+                        data-grid="img-2"
+                        data-title="Les Tyranides"
+                        data-text="Les Tyranides forment une nuée biologique infinie qui dévore toute vie sur son passage. Guidés par une intelligence collective, ils évoluent sans cesse pour s'adapter et survivre.">
+                    </div>
+
+                    <div class="product chaos-3"
+                        data-grid="img-3"
+                        data-title="Les Orks"
+                        data-text="Les Orks vivent pour la guerre et ne cherchent qu'une chose : se battre encore et encore. Leur force brute et leur technologie bricolée mais efficace les rendent imprévisibles et redoutables.">
+                    </div>
+
+                    <div class="product chaos-4"
+                        data-grid="img-4"
+                        data-title="Les Démons du Chaos"
+                        data-text="Les démons du Chaos sont des entités issues du Warp, incarnations vivantes des dieux sombres. Ils surgissent dans la réalité pour semer destruction, folie et corruption au nom de leurs maîtres.">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="faction-info">
+            <h3 class="faction-title">Les Space Marines du Chaos</h3>
+            <p class="faction-text">Petit texte sur les Space Marines du Chaos à compléter plus tard.</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/Flip.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrambleTextPlugin.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
